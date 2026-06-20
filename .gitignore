@@ -1,0 +1,24 @@
+# Auto-generated SSL certs (regenerated on startup)
+cert.pem
+key.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.log

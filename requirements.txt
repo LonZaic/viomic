@@ -1,0 +1,6 @@
+aiohttp>=3.9
+opencv-python>=4.8
+numpy>=1.24
+pyvirtualcam>=0.10
+cryptography>=41
+qrcode[pil]>=7.4
